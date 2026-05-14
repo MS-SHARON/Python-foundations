@@ -1,4 +1,4 @@
-print("\n BASIC CALCULATOR \n")
+print("\n  CALCULATOR \n")
 
 # Input two numbers 
 try:
